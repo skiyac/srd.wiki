@@ -14,3 +14,10 @@ _**Available commands:**_
 *   import:panier:                           Import data from CSV file
 *   [import:zoho_contacts](https://github.com/skiyac/srd/wiki/import:zoho_contacts):                    Import data from zoho
 
+#  export
+*   export:csv                              export agregat data to CSV file
+*   export:shopify_commandes                Import data from shopify
+*   export:shopify_contacts                 Import data from shopify
+*   export:shopify_panier                   Import data from shopify
+*   export:zoho_contacts                    export data from zoho
+
