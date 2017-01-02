@@ -1,9 +1,10 @@
 la commande a lancer en cron:
  
 ***
-> php /var/www/html/AGREGATSCDC/app/console import:zoho_contacts **24112016** date au format dmY .
+> php /var/www/html/AGREGATSCDC/app/console import:zoho_contacts **24112016** 
 
 ***
+la date en paramètre au format dmY .
 
 `si la date n'est pas fournis en paramètre, le script prend la date du jours`
 
