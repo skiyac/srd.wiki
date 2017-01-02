@@ -12,5 +12,5 @@ _**Available commands:**_
 *   import:details_panier:                   Import data from CSV file
 *   import:mail:                             Import data from zoho
 *   import:panier:                           Import data from CSV file
-*   import:zoho_contacts:                    Import data from zoho
+*   [import:zoho_contacts](http):                    Import data from zoho
 
